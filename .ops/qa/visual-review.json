@@ -1,0 +1,38 @@
+{
+  "schema": "ti-broker.project-visual-review/v1",
+  "status": "approved",
+  "project": "outros-03-lyrics-pro",
+  "approved": true,
+  "reviewed_at": "2026-10-06T14:44:43.441232+00:00",
+  "reviewer": "independent-qa",
+  "required_viewports": [
+    "desktop",
+    "notebook",
+    "mobile"
+  ],
+  "required_checks": [
+    "hierarchy",
+    "readability",
+    "typography",
+    "alignment",
+    "spacing",
+    "consistency",
+    "contrast",
+    "responsive",
+    "no_overlap",
+    "states",
+    "brand_reference",
+    "finish_quality"
+  ],
+  "evidence": [
+    {
+      "path": "/projetos/ECOSSISTEMA/60-RUNTIME/OPS-V2/runs/20261006T050709Z-outros-03-lyrics-pro-bd489e/visual/review.json",
+      "sha256": "6c146aaf7571b7030c343d0673b511f7010fb6e0cc186ff98c69d6788345254a"
+    },
+    {
+      "path": "/projetos/ECOSSISTEMA/60-RUNTIME/OPS-V2/runs/20261006T050709Z-outros-03-lyrics-pro-bd489e/visual/capture.json",
+      "sha256": "b4902693ed64b5c90afdb13fe6f86af19808703d316dba8b3d48d0f7fa14f3d5"
+    }
+  ],
+  "notes": "Independent rendered Visual QA PASS; evidence hashes pinned to the completed E2E run."
+}
